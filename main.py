@@ -14,17 +14,18 @@ def get_system_info():
 print(get_system_info())
 
 
-def check_version_python ():
+def check_version_python (current_version):
 
-  versao_minima = (3, 10)
-  current_version = tuple(map(int, platform.python_version().split('.')))
+  versao_minima = ((3, 10))
 
   if current_version < versao_minima:
     return False 
   else:
     return True
+  
 
-resultado = check_version_python()
+versao_instalada= tuple(map(int, platform.python_version().split('.')))
+resultado = check_version_python(())
 print (resultado)
 
 if resultado :
