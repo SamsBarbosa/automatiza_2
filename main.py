@@ -11,7 +11,11 @@ def get_system_info():
         "processor": platform.processor()
     }
     return system_info
-print(get_system_info())
+
+info = get_system_info()
+
+for chave, valor in info.items():
+    print(f"{chave}: {valor}")
 
 
 def check_version_python (current_version):
