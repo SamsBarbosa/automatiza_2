@@ -25,7 +25,7 @@ def check_version_python (current_version):
   
 
 versao_instalada= tuple(map(int, platform.python_version().split('.')))
-resultado = check_version_python(())
+resultado = check_version_python((versao_instalada))
 print (resultado)
 
 if resultado :
